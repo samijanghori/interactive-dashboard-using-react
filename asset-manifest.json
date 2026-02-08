@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/interactive-dashboard/static/css/main.4fb1abd2.css",
+    "main.js": "/interactive-dashboard/static/js/main.7f020f7e.js",
+    "index.html": "/interactive-dashboard/index.html",
+    "main.4fb1abd2.css.map": "/interactive-dashboard/static/css/main.4fb1abd2.css.map",
+    "main.7f020f7e.js.map": "/interactive-dashboard/static/js/main.7f020f7e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4fb1abd2.css",
+    "static/js/main.7f020f7e.js"
+  ]
+}
